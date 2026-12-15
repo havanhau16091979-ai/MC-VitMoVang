@@ -109,6 +109,12 @@ input {
 
 .hero {
     padding: 85px 8%;
+    background-image:
+        linear-gradient(rgba(10, 15, 10, 0.55), rgba(10, 15, 10, 0.55)),
+        url("images/banner-moi.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     min-height: 500px;
     display: grid;
     grid-template-columns: 1.1fr .9fr;
