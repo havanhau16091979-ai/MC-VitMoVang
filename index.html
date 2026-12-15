@@ -1,213 +1,331 @@
 <!DOCTYPE html>
+
 <html lang="vi">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="theme-color" content="#101510">
 
-    <title>MC VitMoVang | Minecraft Addons</title>
+    <title>MC VitMoVang | Thư viện Minecraft</title>
 
-    <meta name="description" content="MC VitMoVang - Khám phá Addons, Texture Packs, Maps và Shaders dành cho Minecraft.">
+    <meta name="description" content="MC VitMoVang - Khám phá Addons, Gói tài nguyên, Bản đồ và Shaders dành cho Minecraft.">
 
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-<!-- HEADER -->
+<!-- THANH ĐIỀU HƯỚNG -->
+
 <header class="header">
+
     <a href="#home" class="logo">
+
         <span class="logo-icon">M</span>
+
         <span>MC <b>VitMoVang</b></span>
+
     </a>
 
     <nav class="navigation">
+
         <a href="#home">Trang chủ</a>
+
         <a href="#library">Thư viện</a>
+
         <a href="#about">Giới thiệu</a>
+
     </nav>
 
     <a href="#library" class="header-btn">Khám phá</a>
 
     <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">
+
         ☰
+
     </button>
+
 </header>
 
-<!-- HERO -->
+<!-- TRANG CHỦ -->
+
 <main>
 
 <section class="hero" id="home">
+
     <div class="hero-content">
 
-        <span class="tag">MINECRAFT RESOURCE LIBRARY</span>
+        <span class="tag">THƯ VIỆN TÀI NGUYÊN MINECRAFT</span>
 
         <h1>
-            EXPLORE A NEW
-            <span>MINECRAFT WORLD.</span>
+
+            KHÁM PHÁ
+
+            <span>THẾ GIỚI MINECRAFT.</span>
+
         </h1>
 
         <p>
-            Chào mừng đến với MC VitMoVang.
+
+            Chào mừng bạn đến với MC VitMoVang!
+
             Khám phá những Addons, Texture Packs,
+
             Maps và Shaders độc đáo dành cho Minecraft.
+
         </p>
 
         <a href="#library" class="main-btn">
+
             Khám phá ngay <span>→</span>
+
         </a>
 
         <div class="hero-note">
+
             <span class="online-dot"></span>
-            YOUR MINECRAFT RESOURCE HUB
+
+            KHÔNG GIAN TÀI NGUYÊN MINECRAFT
+
         </div>
+
     </div>
 
     <div class="hero-image">
+
         <img src="images/banner.jpg"
+
              alt="Thế giới Minecraft"
+
              onerror="this.src='images/dragon.jpg'">
 
         <div class="image-label">
+
             <span>MC VitMoVang</span>
-            <small>DISCOVER MORE</small>
+
+            <small>KHÁM PHÁ NGAY</small>
+
         </div>
+
     </div>
+
 </section>
 
-<!-- STATISTICS -->
+<!-- THỐNG KÊ -->
+
 <section class="stats">
+
     <div class="stat-item">
+
         <h2 id="totalCount">0</h2>
+
         <p>Tài nguyên</p>
+
     </div>
 
     <div class="stat-item">
+
         <h2>04</h2>
+
         <p>Danh mục</p>
+
     </div>
 
     <div class="stat-item">
+
         <h2>24/7</h2>
-        <p>Khám phá</p>
+
+        <p>Luôn sẵn sàng khám phá</p>
+
     </div>
+
 </section>
 
-<!-- LIBRARY -->
+<!-- THƯ VIỆN -->
+
 <section class="library" id="library">
 
     <div class="section-heading">
+
         <div>
-            <span class="tag">EXPLORE COLLECTION</span>
+
+            <span class="tag">BỘ SƯU TẬP TÀI NGUYÊN</span>
+
             <h2>Thư viện Minecraft</h2>
+
             <p>Khám phá những tài nguyên Minecraft thú vị.</p>
+
         </div>
 
-        <span class="library-label">MCVMV COLLECTION</span>
+        <span class="library-label">BỘ SƯU TẬP MCVMV</span>
+
     </div>
 
-    <!-- SEARCH -->
+    <!-- TÌM KIẾM -->
+
     <div class="tools">
+
         <div class="search-box">
+
             <span>⌕</span>
+
             <input
+
                 type="text"
+
                 id="searchInput"
+
                 placeholder="Tìm kiếm addon, pack, map..."
+
             >
+
         </div>
 
-        <!-- FILTER -->
+        <!-- DANH MỤC -->
+
         <div class="filters">
+
             <button class="filter active" data-category="all">
+
                 Tất cả
+
             </button>
 
             <button class="filter" data-category="Addon">
+
                 Addons
+
             </button>
 
             <button class="filter" data-category="Texture Pack">
-                Texture Packs
+
+                Gói giao diện
+
             </button>
 
             <button class="filter" data-category="Map">
-                Maps
+
+                Bản đồ
+
             </button>
 
             <button class="filter" data-category="Shader">
-                Shaders
+
+                Đổ bóng
+
             </button>
+
         </div>
+
     </div>
 
-    <!-- PRODUCTS -->
+    <!-- DANH SÁCH TÀI NGUYÊN -->
+
     <div class="product-grid" id="productGrid"></div>
 
     <div class="empty" id="empty">
+
         <span>⌕</span>
+
         <h3>Không tìm thấy tài nguyên</h3>
-        <p>Thử tìm kiếm bằng từ khóa khác nhé.</p>
+
+        <p>Hãy thử tìm kiếm bằng từ khóa khác nhé!</p>
+
     </div>
 
 </section>
 
-<!-- ABOUT -->
+<!-- GIỚI THIỆU -->
+
 <section class="about" id="about">
 
     <div class="about-content">
-        <span class="tag">ABOUT MC VITMOVANG</span>
+
+        <span class="tag">VỀ MC VITMOVANG</span>
 
         <h2>
-            MORE THAN JUST
+
+            KHÔNG CHỈ LÀ
+
             <span>MINECRAFT.</span>
+
         </h2>
 
         <p>
+
             MC VitMoVang là thư viện tổng hợp và giới thiệu
+
             các tài nguyên Minecraft. Tại đây, bạn có thể
+
             khám phá Addons, Texture Packs, Maps và Shaders
+
             với hình ảnh, thông tin và liên kết tải xuống.
+
+            Chúng tôi mong muốn mang đến cho bạn
+
+            những trải nghiệm Minecraft thú vị hơn!
+
         </p>
 
         <a href="#library" class="main-btn">
+
             Khám phá thư viện →
+
         </a>
+
     </div>
 
     <div class="about-decoration">
+
         <div class="cube">M</div>
+
         <span>MCVMV</span>
+
     </div>
 
 </section>
 
 </main>
 
-<!-- FOOTER -->
+<!-- CHÂN TRANG -->
+
 <footer class="footer">
 
     <a href="#home" class="logo">
+
         <span class="logo-icon">M</span>
+
         <span>MC <b>VitMoVang</b></span>
+
     </a>
 
     <p>
+
         © 2026 MC VitMoVang.
-        Minecraft Resource Library.
+
+        Thư viện tài nguyên Minecraft.
+
     </p>
 
-    <a href="#home" class="back-top">Back to top ↑</a>
+    <a href="#home" class="back-top">Lên đầu trang ↑</a>
 
 </footer>
 
-<!-- DETAIL MODAL -->
+<!-- CỬA SỔ CHI TIẾT ADDON -->
+
 <div class="modal" id="detailModal">
 
     <div class="modal-content">
 
         <button class="close-modal" id="closeModal">
+
             ×
+
         </button>
 
         <img id="modalImage" src="" alt="">
@@ -221,27 +339,43 @@
             <p id="modalDescription"></p>
 
             <div class="modal-info">
-                <span>VERSION</span>
+
+                <span>PHIÊN BẢN</span>
+
                 <strong id="modalVersion"></strong>
+
             </div>
 
             <a href="#"
+
                id="downloadButton"
+
                class="main-btn download-btn"
+
                target="_blank"
+
                rel="noopener noreferrer">
-                DOWNLOAD NOW →
+
+                TẢI XUỐNG NGAY →
+
             </a>
 
             <p class="download-note">
-                Kiểm tra phiên bản Minecraft trước khi cài đặt.
+
+                Hãy kiểm tra phiên bản Minecraft
+
+                trước khi cài đặt tài nguyên.
+
             </p>
 
         </div>
+
     </div>
+
 </div>
 
 <script src="script.js"></script>
 
 </body>
+
 </html>
