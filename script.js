@@ -6,12 +6,12 @@ const products = [
 
     {
         id: 1,
-        name: "Dragon Addon",
+        name: "The BroKen Dream",
         category: "Addon",
-        version: "1.21+",
-        image: "images/dragon.jpg",
-        description: "Khám phá thế giới rồng với những sinh vật huyền thoại và trải nghiệm phiêu lưu mới.",
-        download: "https://example.com/dragon"
+        version: "1.26+",
+        image: "images/thebroken.png",
+        description: "Khám phá thế giới với những con mob kinh dị và mối nguy hiểm luôn rình dập why why whyyy ??.",
+        download: "https://news.tapvietcode.com/dc-2/?slug=QbWCfdUfM3&alias=QbWCfdUfM3&dataUrl=https%3A%2F%2Flink4sub.com%2Fapi%2Fpublic%2Flinks%2FQbWCfdUfM3%3FvisitToken%3D10adc8f0-4c90-48ae-8bb2-5ad3705f4a3e"
     },
 
     {
