@@ -709,3 +709,133 @@ input {
     border-radius: 12px;
     display: block;
 }
+
+admin-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    background: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+}
+
+.admin-modal {
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #fff;
+    color: #111827;
+    border-radius: 25px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.3);
+    animation: adminAppear .3s ease;
+}
+
+@keyframes adminAppear {
+    from {
+        opacity: 0;
+        transform: scale(.94);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 25px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.admin-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.admin-title h2 {
+    font-size: 23px;
+    margin: 0;
+    font-weight: 800;
+}
+
+.admin-heart {
+    font-size: 40px;
+    color: #10b981;
+}
+
+.admin-x {
+    border: none;
+    background: #f1f5f9;
+    color: #64748b;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.admin-content {
+    padding: 22px 25px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.admin-content p {
+    margin: 15px 0 28px;
+}
+
+.admin-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 20px 25px;
+    background: #f8fafc;
+    border-top: 2px solid #e5e7eb;
+}
+
+.admin-footer button {
+    border: none;
+    border-radius: 13px;
+    padding: 14px 25px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#muteNotice {
+    background: #e2e8f0;
+    color: #111827;
+}
+
+#dismissNotice {
+    background: #10b981;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .admin-title h2 {
+        font-size: 19px;
+    }
+
+    .admin-content {
+        padding: 18px;
+        font-size: 16px;
+    }
+
+    .admin-footer {
+        padding: 16px;
+    }
+
+    .admin-footer button {
+        padding: 13px 18px;
+        font-size: 14px;
+    }
+}
