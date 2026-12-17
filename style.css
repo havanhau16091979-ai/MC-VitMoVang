@@ -718,7 +718,7 @@ input {
     justify-content: center;
     align-items: center;
     padding: 18px;
-    background: rgba(15, 23, 42, 0.62);
+    background: rgba(5, 15, 7, 0.85);
     backdrop-filter: blur(7px);
     -webkit-backdrop-filter: blur(7px);
 }
