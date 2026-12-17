@@ -278,3 +278,38 @@ navigation.querySelectorAll("a").forEach(link => {
 renderProducts();
 
 console.log("MC VitMoVang is ready!");
+
+const noticeOverlay = document.getElementById("noticeOverlay");
+const closeNotice = document.getElementById("closeNotice");
+const dismissNotice = document.getElementById("dismissNotice");
+const muteNotice = document.getElementById("muteNotice");
+
+const muteUntil = Number(
+    localStorage.getItem("noticeMuteUntil")
+) || 0;
+
+// Kiểm tra thời gian tắt thông báo
+if (Date.now() < muteUntil) {
+    noticeOverlay.style.display = "none";
+}
+
+// Đóng thông báo
+function closeAdminNotice() {
+    noticeOverlay.style.display = "none";
+}
+
+// Nút X
+closeNotice.addEventListener("click", closeAdminNotice);
+
+// Nút Đóng
+dismissNotice.addEventListener("click", closeAdminNotice);
+
+// Nút Ẩn luôn trong 2 giờ
+muteNotice.addEventListener("click", () => {
+    localStorage.setItem(
+        "noticeMuteUntil",
+        Date.now() + 2 * 60 * 60 * 1000
+    );
+
+    closeAdminNotice();
+});
