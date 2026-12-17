@@ -725,7 +725,7 @@ input {
 
 .admin-modal {
     width: 100%;
-    max-width: 520px;
+    max-width: 650px;
     max-height: 90vh;
     overflow-y: auto;
     background: #fff;
@@ -761,7 +761,7 @@ input {
 }
 
 .admin-title h2 {
-    font-size: 23px;
+    font-size: 26px;
     margin: 0;
     font-weight: 800;
 }
@@ -783,9 +783,9 @@ input {
 }
 
 .admin-content {
-    padding: 22px 25px;
-    font-size: 17px;
-    line-height: 1.7;
+    padding: 30px 35px;
+    font-size: 18px;
+    line-height: 1.8;
 }
 
 .admin-content p {
