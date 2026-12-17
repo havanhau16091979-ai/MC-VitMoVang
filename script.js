@@ -16,12 +16,12 @@ const products = [
 
     {
         id: 2,
-        name: "Furniture Addon",
+        name: "Breathe Việt Hoá",
         category: "Addon",
-        version: "1.21+",
-        image: "images/furniture.jpg",
-        description: "Bổ sung nhiều món đồ nội thất giúp trang trí ngôi nhà Minecraft đẹp hơn.",
-        download: "https://example.com/furniture"
+        version: "1.26+",
+        image: "images/pack_icon01.png",
+        description: "Là addon giúp thế giới Minecraft chân thực hơn, đẹp hơn.",
+        download: "https://vuotnhanh.com/4RPN"
     },
 
     {
