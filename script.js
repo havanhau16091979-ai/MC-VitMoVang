@@ -284,9 +284,7 @@ const closeNotice = document.getElementById("closeNotice");
 const dismissNotice = document.getElementById("dismissNotice");
 const muteNotice = document.getElementById("muteNotice");
 
-const muteUntil = Number(
-    localStorage.getItem("noticeMuteUntil")
-) || 0;
+const muteUntil = 0;
 
 // Kiểm tra thời gian tắt thông báo
 if (Date.now() < muteUntil) {
